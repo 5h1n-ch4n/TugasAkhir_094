@@ -1,0 +1,112 @@
+{
+  "station_id": "AWS_TPST_VC",
+  "data_source": "Visual Crossing Weather API (history)",
+  "trained_at_wib": "2026-11-25 06:07:16",
+  "train_samples": 2494,
+  "test_samples": 0,
+  "features": [
+    "suhu",
+    "kelembapan",
+    "tekanan",
+    "cahaya",
+    "hujan",
+    "kecepatan_angin",
+    "temp_change_1h",
+    "humidity_change_1h",
+    "pressure_change_1h",
+    "rain_sum_3h",
+    "temp_avg_3h",
+    "humidity_avg_3h",
+    "cloudcover"
+  ],
+  "classes": [
+    "Hujan Sedang-Hujan Sedang",
+    "Berawan",
+    "Cerah",
+    "Hujan Lebat",
+    "Hujan Ringan"
+  ],
+  "svc_best_params": {
+    "svc__kernel": "linear",
+    "svc__C": 1.0,
+    "svc__gamma": "scale",
+    "svc__class_weight": "balanced"
+  },
+  "svc_metrics": {
+    "accuracy": 0.4248,
+    "f1_weighted": 0.4663,
+    "rain_recall": 0.8385
+  },
+  "svr_metrics": {
+    "suhu": {
+      "MAE": 0.4831,
+      "RMSE": 0.7124
+    },
+    "kelembapan": {
+      "MAE": 2.5177,
+      "RMSE": 3.8489
+    },
+    "kecepatan_angin": {
+      "MAE": 1.6741,
+      "RMSE": 2.4534
+    },
+    "hujan": {
+      "MAE": 0.411,
+      "RMSE": 0.828
+    }
+  },
+  "holdout_metrics": {
+    "split_index": 1995,
+    "train_samples": 1995,
+    "test_samples": 499,
+    "svc_metrics": {
+      "accuracy": 0.4248,
+      "f1_weighted": 0.4663,
+      "rain_recall": 0.8385
+    },
+    "svr_metrics": {
+      "suhu": {
+        "MAE": 0.4831,
+        "RMSE": 0.7124
+      },
+      "kelembapan": {
+        "MAE": 2.5177,
+        "RMSE": 3.8489
+      },
+      "kecepatan_angin": {
+        "MAE": 1.6741,
+        "RMSE": 2.4534
+      },
+      "hujan": {
+        "MAE": 0.411,
+        "RMSE": 0.828
+      }
+    }
+  },
+  "train_bounds": {
+    "suhu": {
+      "min": 21.22,
+      "max": 36.67
+    },
+    "kelembapan": {
+      "min": 27.85,
+      "max": 97.64
+    },
+    "kecepatan_angin": {
+      "min": 0.32,
+      "max": 31.7
+    },
+    "hujan": {
+      "min": 0.0,
+      "max": 10.795
+    }
+  },
+  "train_fraction": 1.0,
+  "train_class_distribution": {
+    "Berawan": 1226,
+    "Cerah": 564,
+    "Hujan Sedang-Hujan Sedang": 536,
+    "Hujan Ringan": 132,
+    "Hujan Lebat": 36
+  }
+}

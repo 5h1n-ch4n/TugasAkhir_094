@@ -1,0 +1,23 @@
+config_secrets.h
+**/config_secrets.h
+dashboard/.streamlit/secrets.toml
+**/serviceAccountKey.json
+**/.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Environment & local overrides
+.env
+.env.*
+!.env.example
+
+# Dashboard runtime / user data (password hashes, profil)
+.auth_db.json
+.profiles.json
+.stations.json
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp

@@ -1,0 +1,89 @@
+{
+  "trained_at_wib": "2026-11-21 23:35:53",
+  "train_samples": 2645,
+  "test_samples": 662,
+  "features": [
+    "V",
+    "I",
+    "P",
+    "V_mean_w",
+    "I_mean_w",
+    "P_mean_w",
+    "P_std_w",
+    "dV",
+    "dI",
+    "dP",
+    "hour_sin",
+    "hour_cos"
+  ],
+  "classes": {
+    "0": "MALAM",
+    "1": "NORMAL",
+    "2": "IRADIASI_RENDAH",
+    "3": "PENURUNAN_DAYA",
+    "4": "CHARGING_DIBATASI",
+    "5": "GANGGUAN"
+  },
+  "best_params": {
+    "svc__C": 50.0,
+    "svc__gamma": "scale"
+  },
+  "metrics": {
+    "accuracy": 0.9471,
+    "f1_macro": 0.9222
+  },
+  "classification_report": {
+    "MALAM": {
+      "precision": 1.0,
+      "recall": 0.9765625,
+      "f1-score": 0.9881422924901185,
+      "support": 128.0
+    },
+    "NORMAL": {
+      "precision": 0.9230769230769231,
+      "recall": 0.9523809523809523,
+      "f1-score": 0.9375,
+      "support": 126.0
+    },
+    "IRADIASI_RENDAH": {
+      "precision": 0.9851851851851852,
+      "recall": 0.9708029197080292,
+      "f1-score": 0.9779411764705882,
+      "support": 137.0
+    },
+    "PENURUNAN_DAYA": {
+      "precision": 0.819047619047619,
+      "recall": 0.9555555555555556,
+      "f1-score": 0.882051282051282,
+      "support": 90.0
+    },
+    "CHARGING_DIBATASI": {
+      "precision": 0.9935064935064936,
+      "recall": 0.9053254437869822,
+      "f1-score": 0.9473684210526315,
+      "support": 169.0
+    },
+    "GANGGUAN": {
+      "precision": 0.7692307692307693,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8,
+      "support": 12.0
+    },
+    "accuracy": 0.947129909365559,
+    "macro avg": {
+      "precision": 0.9150078316744983,
+      "recall": 0.9323267841274755,
+      "f1-score": 0.9221671953441034,
+      "support": 662.0
+    },
+    "weighted avg": {
+      "precision": 0.9518515332714731,
+      "recall": 0.947129909365559,
+      "f1-score": 0.9481495969149786,
+      "support": 662.0
+    }
+  },
+  "note": "Data simulasi — bukan klaim kinerja lapangan.",
+  "subsample_per_class": 600,
+  "raw_dataset_rows": 181436
+}

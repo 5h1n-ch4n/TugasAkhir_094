@@ -1,0 +1,22 @@
+{
+  "timestamp_wib": "2026-11-21 23:24:00 WIB",
+  "predicted_code": 2,
+  "predicted_class": "IRADIASI_RENDAH",
+  "alarm": false,
+  "probabilities_pct": {
+    "MALAM": 0.06,
+    "NORMAL": 0.0,
+    "IRADIASI_RENDAH": 99.86,
+    "PENURUNAN_DAYA": 0.0,
+    "CHARGING_DIBATASI": 0.0,
+    "GANGGUAN": 0.07
+  },
+  "telemetry": {
+    "V": 18.038,
+    "I": 0.138,
+    "P": 2.487,
+    "P_mean_w": 2.629,
+    "P_std_w": 0.3836
+  },
+  "disclaimer": "Hasil dari data simulasi / pipeline demo — ganti dengan data ukur Anda."
+}

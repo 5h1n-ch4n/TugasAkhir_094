@@ -1,0 +1,29 @@
+{
+  "station_id": "AWS_TPST_VC",
+  "station_location": "TPST Universitas Diponegoro, Semarang",
+  "object_type": "Kandang Ayam Pejantan",
+  "data_source": "Visual Crossing Weather API (riil)",
+  "observation_time": "2026-11-25 23:00:00 WIB",
+  "forecast_time": "2026-11-26 00:00:00 WIB",
+  "predicted_class": "Hujan Ringan",
+  "probabilities_pct": {
+    "Hujan Sedang": 16.23,
+    "Berawan": 0.4,
+    "Cerah": 0.04,
+    "Hujan Lebat": 8.13,
+    "Hujan Ringan": 75.21
+  },
+  "forecast_values": {
+    "suhu": 26.2,
+    "kelembapan": 88.41,
+    "kecepatan_angin": 5.0,
+    "hujan": 0.06
+  },
+  "thi_forecast": 77.81,
+  "heat_stress_status": "NYAMAN (AMAN)",
+  "fan_recommendation": "VENTILASI NORMAL / MINIMAL",
+  "recommendations": [
+    "Info Cuaca: Diprediksi Hujan Ringan (curah hujan ~0.1 mm). Ayam pejantan tahan suhu dingin, cukup pastikan ventilasi tetap lancar.",
+    "[KONDISI NYAMAN] Suhu prediksi 26.2°C (THI: 77.81). Suhu ideal untuk ayam pejantan (tahan dingin, tidak perlu pemanas). Kipas cukup mode sirkulasi normal."
+  ]
+}
