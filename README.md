@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tugas Akhir (PLS FINAL) — Monitoring Kandang Ayam
 
 Paket lengkap tugas akhir: **firmware ESP32** (2 profil WiFi), **pipeline** olah data → Firebase, **dashboard Streamlit Kandang Monitor**.
@@ -69,3 +70,6 @@ python scripts/verify_package.py
 ```
 
 Harus mencetak `VERIFIKASI OK`.
+=======
+# TugasAkhir_094
+>>>>>>> 5951b8703011a726f660977ac03d05d3a1ef3322
